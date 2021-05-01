@@ -7,26 +7,29 @@
 
   Here 2 type of projects exists.
 
-  `1. New project`    `2. Already Existing project`
+  `1. New project`    `2. Already Existing/Running project`
 
-   **1. NEW project**
- 
+   **1. NEW project** - _If YES_
+    
    `The project contains 2 types of contract`
 
-    1. Engineering and procurement contract  2. Bill of quantities contract 
+    1. Engineering procurement and construction contract  2. Bill of quantities contract 
        
-       1. Engineering and Procurement Project contract
+       1. Engineering Procurement and construction contract - _If YES_
       
-          An Engineering and Procurement Project contract is a lumpsum amount project in which the execution schedule is differentiated in percentages. 
+          An Engineering Procurement and construction Project contract is a lumpsum amount project in which the execution schedule is differentiated in 
+          percentages. 
           For example (The Total cost of the Personal computer is Rs.1000, where Personal computer consists of parts which is scheduled in following way 
           1. After installing monitor - 10% amount - Rs.100, After installing keyboard- 5% amount - Rs.50, after installing mouse-5% amount - Rs.50, 
           after installing Central processing unit- 80% amount - Rs. 800).
 
-          Here user have 2 options 
-          1. Convert the contract into Bill of Quantities contract or else
-          2. Continue with the Engineering and Procurement contract
+          In this contract there are 2 options
+ 
+          1. Convert the contract into Bill of Quantities contract (Here we convert whole engineering procurement and construction contract into bill of 
+             quantities) or else - _If YES_
+          2. Continue with the Engineering Procurement and construction contract - _If NO_
 
-       2. BOQ Project - Selection will execute in Main Content 
+       2. Bill of quantities contract - _If YES_
 
          A Bill of Quantities contract is item rate contract in which the whole project is divided into items with fixed quantities and all items are 
          assigned with fixed rates. 
@@ -41,27 +44,34 @@
          5.  Cable's          No's       5.0     Rs.5      Rs.25
          6.  Installation     Lumpsum    1.0     Rs.115    Rs.115
 
-                                    Total Cost of Project  Rs.1000 )
+                                    Total Cost of Project  Rs.1000).
 
-   **2. EXISTING** - `create a component` - If user choose 
+     `After selecting any 1 option of above mentioned contracts next it leads to project scheduling`
 
-       1. EPC project - Selection will execute and ask user to choose any 1 below
+   **2. EXISTING/RUNNING  project** - _If YES_
 
-        * Convert to EPC project to BOQ project
+      `The project contains 2 types of contract`
 
-          * User is taken to predefined template to get the Inputs of the project
-          * User is taken to predefined template to get the Inputs of already completed project data. 
+       1. Engineering Procurement and construction contract - _If YES_
+   
+          In this contract there are 2 options
  
-        * Continue with the EPC project
+          1. Convert the contract into Bill of Quantities contract (Here we convert whole engineering procurement and construction contract into bill of 
+             quantities) or else - _If YES_
+          2. Continue with the Engineering and Procurement contract - _If NO_
 
-          * User is taken to predefined template to get the Inputs of the project
-          * User is taken to predefined template to get the inputs of already completed project data.
+       2. Bill of quantities contract - _If YES_
 
-       2. BOQ Project - Selection will execute in Main Content 
+      `After selecting any 1 option of above mentioned contracts next it is project scheduling`
 
-         * User is taken to predefined template to get the Inputs of the project
-         * User is taken to predefined template to get the already completed project data.
+     `Since it is already existing project, get inputs of the project in already predefined template`
 
+ **After selecting any of 1 of two types of projects i.e., 1. New project, 2. Existing/Running project**
+     
+   `Get the inputs for the project in predefined template which include`
+
+     * Project name, start date of project, end date of project, cost of the project, duration of the project.  
+ 
   ### Project details 
 
    `After getting all the inputs from the user it should update in the project details`
