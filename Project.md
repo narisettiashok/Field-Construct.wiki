@@ -20,6 +20,7 @@
         * Monthly progress report graph - `create a component`
 
     2. Financial - `create a component`
+
       1. Billing details - `create a component`
       2. Turn over details along with the graph - `create a component`
       3. Billing vs workdone comparison along with the chart - `create a component`
@@ -57,12 +58,12 @@
         * Convert to EPC project to BOQ project
 
           * User is taken to predefined template to get the Inputs of the project
-          * User is taken to predefined template to get the already completed project data. 
+          * User is taken to predefined template to get the Inputs of already completed project data. 
  
         * Continue with the EPC project
 
           * User is taken to predefined template to get the Inputs of the project
-          * User is taken to predefined template to get the already completed project data.
+          * User is taken to predefined template to get the inputs of already completed project data.
 
        2. BOQ Project - Selection will execute in Main Content 
 
@@ -97,4 +98,16 @@
 
    **2. Financial**
 
-### ssdf
+      1. Billing details - 
+
+        * Get Inputs from user in predefined template for the Running Account bill.
+        * Billed Abstract - Consolidate all running account bills in single abstract
+
+      2. Turn over details along with the graph
+
+        * Financial turn over(Gross billed amount) details from (March to march) along with the graph (turvover amount vs year)
+
+      3. Billing vs workdone comparison along with the chart 
+
+       * Comparison chart physical workdone amount vs billed amount along with the graph
+
