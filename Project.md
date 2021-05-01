@@ -32,26 +32,42 @@
 ## 2. Main Content
 
  ### After adding a Project (ex:- Project name 1)
+
      Following options arise for user to choose
 
    **1. NEW project** - `create a component` - If user choose 
 
-       1. EPC project
-         * Convert to EPC project to BOQ project
-         * Continue with the EPC project
-       2. BOQ Project 
+       1. EPC project - Selection will execute and ask user to choose any 1 below
+
+        * Convert to EPC project to BOQ project
+
+          * User is taken to predefined template to get the Inputs of the project 
+
+        * Continue with the EPC project
+
+          * User is taken to predefined template to get the Inputs of the project
+
+       2. BOQ Project - Selection will execute in Main Content 
+
+         * User is taken to predefined template to get the Inputs of the project 
 
    **2. EXISTING** - `create a component` - If user choose 
 
        1. EPC project - Selection will execute and ask user to choose any 1 below
 
         * Convert to EPC project to BOQ project
-          * User is taken to predefined template to get the Inputs of the project 
-        * Continue with the EPC project
+
           * User is taken to predefined template to get the Inputs of the project
+          * User is taken to predefined template to get the already completed project data. 
+ 
+        * Continue with the EPC project
+
+          * User is taken to predefined template to get the Inputs of the project
+          * User is taken to predefined template to get the already completed project data.
 
        2. BOQ Project - Selection will execute in Main Content 
 
          * User is taken to predefined template to get the Inputs of the project
+         * User is taken to predefined template to get the already completed project data.
 
 ### ssdf
