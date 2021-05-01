@@ -69,4 +69,32 @@
          * User is taken to predefined template to get the Inputs of the project
          * User is taken to predefined template to get the already completed project data.
 
+  ### Project details 
+
+   `After getting all the inputs from the user it should update in the project details`
+
+   **1. Physical**
+
+     1. Daily progress report
+ 
+        * Daily progress report details 
+
+          * input data in predefined template for daily workdone report
+          * Get everyday input data and consolidate in single page workdone abstract
+
+        * Daily progress report graph - Form a graph which show the everyday input data (Graph should be of workdone vs day)
+
+     2. Monthly progress report
+
+        * Monthly progress report details - Consolidate everyday input data in a month and a monthly workdone report
+        * Monthly progress report graph - Form a graph monthly workdone report vs month
+
+     3. Yearly progress report
+        
+        * Yearly progress report details - Consolidate every month workdone data and form yearly workdone report
+        * Yearly progress report graph - Form a graph yearly workdone report vs year
+
+
+   **2. Financial**
+
 ### ssdf
