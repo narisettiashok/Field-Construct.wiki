@@ -64,7 +64,7 @@
 
       `After selecting any 1 option of above mentioned contracts next it is project scheduling`
 
-     `Since it is already existing project, get inputs of the project in already predefined template`
+     `Since it is already existing project, get inputs of the project from predefined template`
 
  **After selecting any of 1 of two types of projects i.e., 1. New project, 2. Existing/Running project**
      
