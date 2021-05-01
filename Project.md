@@ -3,19 +3,17 @@
 
 ## 1. Side Nav
       * Listed of Project with Tree structure 
-         1. Project 1 name 
-            1. NEW project
-               1. EPC project
-                  * If EPC project convert it into BOQ project.
-                  * Else continue with the EPC project.
-               2. BOQ Project
-            2. EXISTING
-               1. EPC project
-                  * If EPC project convert it into BOQ project.
-                  * Else continue with the EPC project.
-               2. BOQ Project
-         2. Project 2
+         1. Project 1 name **Create a Component **
+            1. NEW project **Create a Component **
+               1. EPC project - Selection will execute in Main Content 
+               2. BOQ Project - Selection will execute in Main Content 
+            2. EXISTING **Create a Component **
+               1. EPC project - Selection will execute in Main Content 
+               2. BOQ Project - Selection will execute in Main Content 
+         2. Project 2 name
+             * above component is reused and sequence continues 
          3. Project 3
+            * above component is reused and sequence continues 
 ## 2. Main Content
       1. 
 ### ssdf
