@@ -1,1 +1,9 @@
-Brief Description of Field-Construct
+What is Field-Construct
+
+A civil Highway project consists of various items like earthwork excavation, subgrade preparation, Granular sub base, water bound mecadam, bituminous mecadam, Bituminous concrete, culverts constructions, bridge construction and many more. Every day is a new day in a construction site and those who are involved need to be kept in the loop of what has occurred. One of the easiest ways to do that is by maintaining various project progress reports. However, progress reports might also come with a lot of admin work for project managers depending on the tools they are using in their projects. It’s not an exaggeration to say that project managers use up to 40% of their days on writing reports, jumping from one meeting to another, and chasing people around the site for updates.
+It doesn’t take much to understand that working under such circumstances can have a direct impact on the progress reporting process and cause a lot of stress and frustration to both the project manager and their teams.
+
+The various progress reports include
+1. Daily progress report - (It outline the activities carried out in a project on a daily basis, the tasks completed, milestones achieved).
+Daily progress reports must be filled out with accuracy so that there is a smooth flow of communication that can be referred back to in case of liability issues or legal disputes in the future.
+Items that should be included on each and every daily progress report
