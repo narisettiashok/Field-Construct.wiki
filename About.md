@@ -6,4 +6,8 @@ It doesn’t take much to understand that working under such circumstances can h
 The various progress reports include
 1. Daily progress report - (It outline the activities carried out in a project on a daily basis, the tasks completed, milestones achieved).
 Daily progress reports must be filled out with accuracy so that there is a smooth flow of communication that can be referred back to in case of liability issues or legal disputes in the future.
-Items that should be included on each and every daily progress report
+Items that should be included on each and every daily progress report Date, Weather conditions, Job site conditions, Information about the workers, equipment, material that needed for that day, Status on the performed work, work disruptions and delays, accidental reports etc., and many more as per the site and project conditions.
+
+2. Monthly progress report - (It outlines the activities carried out in a project on a monthly basis)
+The Monthly Progress Report is used to keep track of the progress of a recall. An Monthly progress report consists of a form used to report information regarding the total number of units involved and how many corrections have occurred during a specific time period.
+Monthly progress reports are required to analyze the project status, material and machinery deployment planning, workmen schedule
