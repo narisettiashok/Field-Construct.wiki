@@ -16,7 +16,7 @@ Each and every day progress reports are analyzed and consolidated date wise to f
 3. Yearly progress report - (It outlines the activities carried out in a project on a yearly basis)
 Yearly progress report/annual reports are required for the project get overall project status, profit and loss analysis of the project, turn over details etc.
 
-In order to prepare above progress reports, it is a hectic work for the project managers or engineers who execute the project. Almost 80% of construction works involve similar procedure. So, in order to simplify such hectic work Field-Construct will provide all the above mentioned reports with a single click. Using Field-Construct Every day record the work done progress in a predefined template and use those data and automate to 
+In order to prepare above progress reports, it is a hectic work for the project managers or engineers who execute the project. Almost 80% of construction works involve similar procedure. So, in order to simplify such hectic work Field-Construct will provide all the above mentioned reports with a single click. Using Field-Construct Every day record the work done progress in a predefined template and use those data and automate to form Daily, Monthly and Yearly progress reports.
 
 
 
