@@ -75,8 +75,13 @@
   ### Project details 
 
    `After getting all the inputs from the user it should update in the project details`
+    
+    Generally any project is classified into 2 states. 1. Physical 2. Financial
+
 
    **1. Physical**
+ 
+      Physical status of project consists of mainly work done reports. 
 
      1. Daily progress report
  
