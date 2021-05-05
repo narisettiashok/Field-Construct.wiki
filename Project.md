@@ -81,16 +81,18 @@
 
    **1. Physical**
  
-      Physical status of project consists of mainly work done reports. 
+      Physical status of project consists of mainly work done reports. The quantities executed, milestones achieved, percentage of project completed.
 
      1. Daily progress report
  
         * Daily progress report details 
 
-          * input data in predefined template for daily workdone report
-          * Get everyday input data and consolidate in single page workdone abstract
+          * Every day work done details are entered in form of inputs in predefined templates.
+          * Get everyday work done input data and consolidate in single page abstract, to get the work done details in a day from project. There may be 
+            different project site locations, various items involved. All the data is consolidated date wise and use that data to form monthly and yearly 
+            progress reports.
 
-        * Daily progress report graph - Form a graph which show the everyday input data (Graph should be of workdone vs day)
+          * Daily progress report graph - Form a graph which show the everyday work done data (Graph should be of work done vs day)
 
      2. Monthly progress report
 
