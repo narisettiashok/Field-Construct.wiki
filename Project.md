@@ -96,13 +96,15 @@
 
      2. Monthly progress report
 
-        * Monthly progress report details - Consolidate everyday input data in a month and a monthly workdone report
-        * Monthly progress report graph - Form a graph monthly workdone report vs month
+        * Monthly progress report details - Consolidate everyday input work done data from daily progress reports date wise in a month and form a monthly 
+          work done report
+        * Monthly progress report graph - Form a graph monthly work done report vs month
 
      3. Yearly progress report
         
-        * Yearly progress report details - Consolidate every month workdone data and form yearly workdone report
-        * Yearly progress report graph - Form a graph yearly workdone report vs year
+        * Yearly progress report details - Consolidate every month work done data from Monthly progress reports month wise and form yearly work done 
+          report
+        * Yearly progress report graph - Form a graph yearly work done report vs year
 
 
    **2. Financial**
