@@ -109,16 +109,22 @@
 
    **2. Financial**
 
+        The financial status of the project involves the capital amount involved in project, funds received from client, project stage payment status.  
+
       1. Billing details - 
 
-        * Get Inputs from user in predefined template for the Running Account bill.
-        * Billed Abstract - Consolidate all running account bills in single abstract
+         For every project funds rotation is very important for healthy progress of project. To maintain that project contract provide stage payments 
+         option. It is important to maintain that record and analyze to know the Profit/Loss status of the project.  
 
-      2. Turn over details along with the graph
+        * Get Inputs from user in predefined template for the Running Account bills.
+        * Billed Abstract - Consolidate all running account bills in single abstract.
 
-        * Financial turn over(Gross billed amount) details from (March to march) along with the graph (turvover amount vs year)
+      2. Turn over details of the project along with the graph
 
-      3. Billing vs workdone comparison along with the chart 
+        * Financial turn over(Gross billed amount) details from (previous year March to present year march) along with the graph (turn over amount vs 
+          year)
+
+      3. Billing vs work done comparison along with the chart 
 
        * Comparison chart physical workdone amount vs billed amount along with the graph
 
